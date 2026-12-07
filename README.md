@@ -18,7 +18,9 @@ Awaken checks that Unrest is running and signed in. Started any other way, or af
 
 ## Platforms
 
-Windows 10 or later (x64), macOS on Apple Silicon, and Linux (x64 and ARM64).
+Windows 10 or later (x64), macOS on Apple Silicon, and Linux (x64 and ARM64) with glibc 2.39 or later, such as Ubuntu 24.04.
+
+On Windows, Awaken needs the Microsoft Visual C++ Redistributable 2015-2022 (x64). Most gaming PCs already have it; if Awaken does not start and Windows names `VCRUNTIME140.dll` or `MSVCP140.dll`, install it from [Microsoft](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
 ## License
 
